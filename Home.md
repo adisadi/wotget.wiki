@@ -1,4 +1,4 @@
-Welcome to the wotget wiki!
+Welcome to the WoTget wiki!
 
 [[Installation]]
 
